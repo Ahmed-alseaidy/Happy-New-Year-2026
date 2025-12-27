@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HAPPY NEW YEAR✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="glass-card" id="login-box">
+        <h1 class="main-title">سنة 2025 ✨</h1>
+        <p style="color: rgb(113, 0, 0);">عشان تشوفي المحتوى، دخلي كلمة السر</p>
+        
+        <input type="password" id="passInput" placeholder="كلمة السر هنا...">
+        <p class="hint">💡 تلميح : اكتر احساس بحسه نحيتك انجليزي و كل الحروف كبيره </p>
+        
+        <button class="btn-start" onclick="checkPassword()">دخول ✨</button>
+        <p id="error-msg" style="color: #ffeb3b; display: none; margin-top: 10px;">كلمة السر غلط، حاولي تاني.. 🙃</p>
+    </div>
+
+    <div class="glass-card hidden" id="content-box">
+        <h1 class="main-title">كل سنة وأنتي معايا ❤️</h1>
+        <span class="year">2026</span>
+        <div id="typing-text"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
